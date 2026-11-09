@@ -52,15 +52,15 @@ public final class Zcs19960929 {
 
 ## Projects & Experiments
 
-近期聚焦 **MoviePilot 插件体验** 与 **115 直连媒体自动化**。
+近期聚焦 **媒体库分类整理** 与 **流式扫描、断点续跑**。
 
 <p align="center">
-  <a href="https://github.com/zcs19960929/MoviePilot-Plugins"><img src="assets/project-moviepilot.svg" width="400" alt="MoviePilot-Plugins：兼容 V2/V3 的 MetaTube v1.1.5，支持 115 独立直连、STRM 生成、中文目录弹窗选择与存储模式联动配置。" /></a>
+  <a href="https://github.com/zcs19960929/MoviePilot-Plugins"><img src="assets/project-moviepilot.svg" width="400" alt="MoviePilot-Plugins：兼容 V2/V3 的 MetaTube v1.2.1，支持分类媒体库、流式扫描、增量断点续跑、115 直连与多版本 STRM 管理。" /></a>
   <a href="https://github.com/zcs19960929/uglink-worker-nas"><img src="assets/project-uglink.svg" width="400" alt="uglink-worker-nas：Cloudflare Workers 绿联 NAS 访问网关，提供会话协调与故障恢复。" /></a>
 </p>
 
 <p align="center">
-  <sub>根据 2026.10.26–11.02 的公开提交更新 · <a href="https://github.com/zcs19960929?tab=repositories">探索更多项目 ↗</a></sub>
+  <sub>根据 2026.11.02–11.09 的公开提交更新 · <a href="https://github.com/zcs19960929?tab=repositories">探索更多项目 ↗</a></sub>
 </p>
 
 ## GitHub Analytics
