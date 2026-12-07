@@ -52,15 +52,15 @@ public final class Zcs19960929 {
 
 ## Projects & Experiments
 
-近期聚焦 **网盘订阅转存** 和 **媒体库维护**。
+近期聚焦 **网盘订阅转存** 和 **订阅同步可靠性**。
 
 <p align="center">
-  <a href="https://github.com/zcs19960929/MoviePilot-Plugins"><img src="assets/project-moviepilot.svg" width="400" alt="MoviePilot-Plugins：CloudSubscribe v3.1.0（MoviePilot V3）支持多媒体转存反馈、按目录重建 STRM 和补齐节目图片；另提供 MetaTube v1.4.6（V2/V3）。" /></a>
+  <a href="https://github.com/zcs19960929/MoviePilot-Plugins"><img src="assets/project-moviepilot.svg" width="400" alt="MoviePilot-Plugins：CloudSubscribe v3.3.15（MoviePilot V3）：修复 Trakt 待看分页、转存历史记录、资源优先级配置与缓存清理。" /></a>
   <a href="https://github.com/zcs19960929/uglink-worker-nas"><img src="assets/project-uglink.svg" width="400" alt="uglink-worker-nas：Cloudflare Workers 绿联 NAS 访问网关，提供会话协调与故障恢复。" /></a>
 </p>
 
 <p align="center">
-  <sub>根据 2026.11.16–11.23 的公开提交更新 · <a href="https://github.com/zcs19960929?tab=repositories">探索更多项目 ↗</a></sub>
+  <sub>根据 2026.11.30–12.07 的公开提交更新 · <a href="https://github.com/zcs19960929?tab=repositories">探索更多项目 ↗</a></sub>
 </p>
 
 ## GitHub Analytics
